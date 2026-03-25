@@ -137,8 +137,7 @@ For example, if you find yourself waiting for **pandas** code to finish running 
 To learn more about accelerating pandas on Colab, see the [10 minute guide](https://colab.research.google.com/github/rapidsai-community/showcase/blob/main/getting_started_tutorials/cudf_pandas_colab_demo.ipynb) or
  [US stock market data analysis demo](https://colab.research.google.com/github/rapidsai-community/showcase/blob/main/getting_started_tutorials/cudf_pandas_stocks_demo.ipynb).
 
-<div class="markdown-google-sans">
-
+<div class="markdown-google-sans
 ## Machine learning
 </div>
 
